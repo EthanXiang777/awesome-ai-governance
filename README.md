@@ -38,6 +38,7 @@ Tamper-evident logs and provenance you can actually defend in an audit.
 - [slsa-framework/slsa](https://github.com/slsa-framework/slsa) — Supply-chain Levels for Software Artifacts: a security framework with progressive levels.
 - [tektoncd/chains](https://github.com/tektoncd/chains) — Build provenance and signed metadata for Tekton pipelines.
 - [guacsec/guac](https://github.com/guacsec/guac) — Aggregates and queries software supply-chain metadata.
+- [CSOAI-ORG/councilof-ai](https://github.com/CSOAI-ORG/councilof-ai) — Publishes signed, verifiable AI measurement cards with public roots and an offline verifier.
 - [transparency-dev/trillian](https://github.com/transparency-dev/trillian) — Transparent, append-only log infrastructure.
 
 ## Observability for AI
