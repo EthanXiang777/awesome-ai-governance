@@ -39,6 +39,7 @@ Tamper-evident logs and provenance you can actually defend in an audit.
 - [tektoncd/chains](https://github.com/tektoncd/chains) — Build provenance and signed metadata for Tekton pipelines.
 - [guacsec/guac](https://github.com/guacsec/guac) — Aggregates and queries software supply-chain metadata.
 - [transparency-dev/trillian](https://github.com/transparency-dev/trillian) — Transparent, append-only log infrastructure.
+- [Allowly-AI/screening-decisions-profile](https://github.com/Allowly-AI/screening-decisions-profile) — Defines signed employment-screening receipts and includes Python and JavaScript validators.
 
 ## Observability for AI
 
