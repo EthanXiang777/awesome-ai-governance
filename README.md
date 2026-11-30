@@ -33,14 +33,14 @@ Policy-as-code: encode "what is allowed" once, evaluate it consistently from any
 
 Tamper-evident logs and provenance you can actually defend in an audit.
 
+- [AIGovDev/aigov-core](https://github.com/AIGovDev/aigov-core) — Open-source AI-agent evidence ledger with configured ingestion policy checks, hash-chain verification, and audit exports.
+
 - [sigstore/cosign](https://github.com/sigstore/cosign) — Container signing, verification, and storage in an OCI registry. The reference for software signing.
 - [in-toto/in-toto](https://github.com/in-toto/in-toto) — Framework for securing the integrity of software supply chains.
 - [slsa-framework/slsa](https://github.com/slsa-framework/slsa) — Supply-chain Levels for Software Artifacts: a security framework with progressive levels.
 - [tektoncd/chains](https://github.com/tektoncd/chains) — Build provenance and signed metadata for Tekton pipelines.
 - [guacsec/guac](https://github.com/guacsec/guac) — Aggregates and queries software supply-chain metadata.
 - [transparency-dev/trillian](https://github.com/transparency-dev/trillian) — Transparent, append-only log infrastructure.
-
-- [AIGovDev/aigov-core](https://github.com/AIGovDev/aigov-core) — Open-source AI-agent evidence ledger with configured ingestion policy checks, hash-chain verification, and audit exports.
 
 ## Observability for AI
 
