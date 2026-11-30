@@ -40,6 +40,8 @@ Tamper-evident logs and provenance you can actually defend in an audit.
 - [guacsec/guac](https://github.com/guacsec/guac) — Aggregates and queries software supply-chain metadata.
 - [transparency-dev/trillian](https://github.com/transparency-dev/trillian) — Transparent, append-only log infrastructure.
 
+- [AIGovDev/aigov-core](https://github.com/AIGovDev/aigov-core) — Open-source AI-agent evidence ledger with configured ingestion policy checks, hash-chain verification, and audit exports.
+
 ## Observability for AI
 
 Tracing, metrics, and event pipelines you can route AI workflow telemetry through.
