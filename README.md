@@ -63,6 +63,7 @@ When agent flows get past the chat-loop stage, you need durable execution.
 - [kedacore/keda](https://github.com/kedacore/keda) — Event-driven autoscaling for Kubernetes; pairs with workflow engines for bursty agent loads.
 - [apache/airflow](https://github.com/apache/airflow) — Mature DAG orchestrator; widely used for governed batch AI pipelines.
 - [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) — Modern Python-native workflow orchestrator.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Agent frameworks
 
